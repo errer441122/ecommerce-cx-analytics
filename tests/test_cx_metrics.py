@@ -95,6 +95,25 @@ class CxRealDataTest(unittest.TestCase):
         self.assertGreaterEqual(len(trend), 6)
         self.assertEqual(list(trend), sorted(trend))
 
+    def test_driver_table_evaluates_all_levels_above_min_group(self):
+        # High-risk levels outside top-N volume (e.g. MA state, office_furniture category)
+        # have >= 400 reviews and must not be silently truncated from the driver ranking.
+        levels = {(d["dimension"], d["level"]) for d in self.result["drivers"]}
+        self.assertIn(("customer_state", "MA"), levels)
+        self.assertIn(("product_category", "office_furniture"), levels)
+
+    def test_portuguese_negations_do_not_count_as_positive_satisfaction(self):
+        kws = cx_driver_analysis.THEME_LEXICON["Recomendação / satisfação"]
+        self.assertFalse(cx_driver_analysis._matches_theme(
+            "Recomendação / satisfação", "não gostei do produto e não recomendo", kws
+        ))
+        self.assertFalse(cx_driver_analysis._matches_theme(
+            "Recomendação / satisfação", "estou insatisfeito com a entrega", kws
+        ))
+        self.assertTrue(cx_driver_analysis._matches_theme(
+            "Recomendação / satisfação", "produto excelente, recomendo muito!", kws
+        ))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -13,9 +13,9 @@
       "theme": "Entrega & prazo"
     },
     {
-      "avg_review_score": 4.52,
-      "mentions": 10762,
-      "share_of_comments": 0.2773,
+      "avg_review_score": 4.73,
+      "mentions": 9999,
+      "share_of_comments": 0.2576,
       "theme": "Recomenda\u00e7\u00e3o / satisfa\u00e7\u00e3o"
     },
     {
@@ -94,6 +94,48 @@
       "z": -66.505
     },
     {
+      "cohens_h": -0.343,
+      "diff_ci": [
+        -0.1807,
+        -0.1268
+      ],
+      "diff_vs_rest": -0.1537,
+      "dimension": "product_category",
+      "effect": "small",
+      "level": "office_furniture",
+      "n": 1232,
+      "p_value": 0.0,
+      "rest_rate": 0.7917,
+      "satisfied_ci": [
+        0.6108,
+        0.6644
+      ],
+      "satisfied_rate": 0.638,
+      "significant": true,
+      "z": -13.155
+    },
+    {
+      "cohens_h": 0.323,
+      "diff_ci": [
+        0.0882,
+        0.1408
+      ],
+      "diff_vs_rest": 0.1145,
+      "dimension": "product_category",
+      "effect": "small",
+      "level": "books_general_interest",
+      "n": 488,
+      "p_value": 0.0,
+      "rest_rate": 0.7891,
+      "satisfied_ci": [
+        0.8743,
+        0.9268
+      ],
+      "satisfied_rate": 0.9037,
+      "significant": true,
+      "z": 6.194
+    },
+    {
       "cohens_h": 0.274,
       "diff_ci": [
         0.1025,
@@ -113,6 +155,90 @@
       "satisfied_rate": 0.8596,
       "significant": true,
       "z": 38.923
+    },
+    {
+      "cohens_h": -0.206,
+      "diff_ci": [
+        -0.1232,
+        -0.0556
+      ],
+      "diff_vs_rest": -0.0894,
+      "dimension": "customer_state",
+      "effect": "small",
+      "level": "MA",
+      "n": 709,
+      "p_value": 0.0,
+      "rest_rate": 0.7904,
+      "satisfied_ci": [
+        0.6663,
+        0.7335
+      ],
+      "satisfied_rate": 0.701,
+      "significant": true,
+      "z": -5.82
+    },
+    {
+      "cohens_h": 0.166,
+      "diff_ci": [
+        0.0413,
+        0.0855
+      ],
+      "diff_vs_rest": 0.0634,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "luggage_accessories",
+      "n": 1003,
+      "p_value": 1e-06,
+      "rest_rate": 0.7891,
+      "satisfied_ci": [
+        0.8291,
+        0.873
+      ],
+      "satisfied_rate": 0.8524,
+      "significant": true,
+      "z": 4.9
+    },
+    {
+      "cohens_h": 0.16,
+      "diff_ci": [
+        0.0275,
+        0.0952
+      ],
+      "diff_vs_rest": 0.0614,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "food",
+      "n": 429,
+      "p_value": 0.001859,
+      "rest_rate": 0.7895,
+      "satisfied_ci": [
+        0.814,
+        0.8814
+      ],
+      "satisfied_rate": 0.8508,
+      "significant": true,
+      "z": 3.112
+    },
+    {
+      "cohens_h": -0.155,
+      "diff_ci": [
+        -0.0951,
+        -0.0374
+      ],
+      "diff_vs_rest": -0.0662,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "PA",
+      "n": 928,
+      "p_value": 1e-06,
+      "rest_rate": 0.7904,
+      "satisfied_ci": [
+        0.6945,
+        0.7519
+      ],
+      "satisfied_rate": 0.7241,
+      "significant": true,
+      "z": -4.927
     },
     {
       "cohens_h": 0.154,
@@ -157,6 +283,69 @@
       "z": -15.97
     },
     {
+      "cohens_h": -0.148,
+      "diff_ci": [
+        -0.0878,
+        -0.0386
+      ],
+      "diff_vs_rest": -0.0632,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "CE",
+      "n": 1273,
+      "p_value": 0.0,
+      "rest_rate": 0.7906,
+      "satisfied_ci": [
+        0.7023,
+        0.7512
+      ],
+      "satisfied_rate": 0.7274,
+      "significant": true,
+      "z": -5.493
+    },
+    {
+      "cohens_h": -0.147,
+      "diff_ci": [
+        -0.0784,
+        -0.0472
+      ],
+      "diff_vs_rest": -0.0628,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "BA",
+      "n": 3222,
+      "p_value": 0.0,
+      "rest_rate": 0.7918,
+      "satisfied_ci": [
+        0.7134,
+        0.7441
+      ],
+      "satisfied_rate": 0.7291,
+      "significant": true,
+      "z": -8.598
+    },
+    {
+      "cohens_h": 0.124,
+      "diff_ci": [
+        0.0328,
+        0.0639
+      ],
+      "diff_vs_rest": 0.0484,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "stationery",
+      "n": 2233,
+      "p_value": 0.0,
+      "rest_rate": 0.7886,
+      "satisfied_ci": [
+        0.8211,
+        0.8517
+      ],
+      "satisfied_rate": 0.837,
+      "significant": true,
+      "z": 5.546
+    },
+    {
       "cohens_h": -0.119,
       "diff_ci": [
         -0.0595,
@@ -176,6 +365,27 @@
       "satisfied_rate": 0.7444,
       "significant": true,
       "z": -11.125
+    },
+    {
+      "cohens_h": 0.106,
+      "diff_ci": [
+        0.0113,
+        0.0714
+      ],
+      "diff_vs_rest": 0.0414,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "small_appliances",
+      "n": 603,
+      "p_value": 0.012937,
+      "rest_rate": 0.7895,
+      "satisfied_ci": [
+        0.7989,
+        0.8587
+      ],
+      "satisfied_rate": 0.8308,
+      "significant": true,
+      "z": 2.485
     },
     {
       "cohens_h": 0.105,
@@ -199,6 +409,69 @@
       "z": 15.976
     },
     {
+      "cohens_h": -0.092,
+      "diff_ci": [
+        -0.078,
+        0.0003
+      ],
+      "diff_vs_rest": -0.0389,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "PI",
+      "n": 470,
+      "p_value": 0.039192,
+      "rest_rate": 0.7899,
+      "satisfied_ci": [
+        0.71,
+        0.788
+      ],
+      "satisfied_rate": 0.7511,
+      "significant": true,
+      "z": -2.062
+    },
+    {
+      "cohens_h": 0.088,
+      "diff_ci": [
+        0.0161,
+        0.053
+      ],
+      "diff_vs_rest": 0.0345,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "pet_shop",
+      "n": 1673,
+      "p_value": 0.000588,
+      "rest_rate": 0.7891,
+      "satisfied_ci": [
+        0.8047,
+        0.8412
+      ],
+      "satisfied_rate": 0.8237,
+      "significant": true,
+      "z": 3.437
+    },
+    {
+      "cohens_h": 0.082,
+      "diff_ci": [
+        0.0017,
+        0.0631
+      ],
+      "diff_vs_rest": 0.0324,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "musical_instruments",
+      "n": 601,
+      "p_value": 0.051741,
+      "rest_rate": 0.7895,
+      "satisfied_ci": [
+        0.7894,
+        0.8505
+      ],
+      "satisfied_rate": 0.822,
+      "significant": false,
+      "z": 1.945
+    },
+    {
       "cohens_h": -0.075,
       "diff_ci": [
         -0.0446,
@@ -220,6 +493,27 @@
       "z": -4.762
     },
     {
+      "cohens_h": -0.073,
+      "diff_ci": [
+        -0.0678,
+        0.0066
+      ],
+      "diff_vs_rest": -0.0306,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "PB",
+      "n": 511,
+      "p_value": 0.090487,
+      "rest_rate": 0.7899,
+      "satisfied_ci": [
+        0.7204,
+        0.7943
+      ],
+      "satisfied_rate": 0.7593,
+      "significant": false,
+      "z": -1.693
+    },
+    {
       "cohens_h": 0.07,
       "diff_ci": [
         0.0168,
@@ -239,6 +533,27 @@
       "satisfied_rate": 0.8162,
       "significant": true,
       "z": 4.67
+    },
+    {
+      "cohens_h": 0.07,
+      "diff_ci": [
+        0.0098,
+        0.0459
+      ],
+      "diff_vs_rest": 0.0279,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "fashion_bags_accessories",
+      "n": 1793,
+      "p_value": 0.004137,
+      "rest_rate": 0.7892,
+      "satisfied_ci": [
+        0.7985,
+        0.8343
+      ],
+      "satisfied_rate": 0.8171,
+      "significant": true,
+      "z": 2.868
     },
     {
       "cohens_h": 0.069,
@@ -283,6 +598,48 @@
       "z": -5.156
     },
     {
+      "cohens_h": 0.067,
+      "diff_ci": [
+        0.0125,
+        0.0405
+      ],
+      "diff_vs_rest": 0.0265,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "perfumery",
+      "n": 3066,
+      "p_value": 0.000393,
+      "rest_rate": 0.7889,
+      "satisfied_ci": [
+        0.8013,
+        0.8287
+      ],
+      "satisfied_rate": 0.8154,
+      "significant": true,
+      "z": 3.545
+    },
+    {
+      "cohens_h": -0.063,
+      "diff_ci": [
+        -0.0678,
+        0.0154
+      ],
+      "diff_vs_rest": -0.0262,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "furniture_living_room",
+      "n": 402,
+      "p_value": 0.19902,
+      "rest_rate": 0.7898,
+      "satisfied_ci": [
+        0.7198,
+        0.8026
+      ],
+      "satisfied_rate": 0.7637,
+      "significant": false,
+      "z": -1.284
+    },
+    {
       "cohens_h": 0.057,
       "diff_ci": [
         0.014,
@@ -302,6 +659,48 @@
       "satisfied_rate": 0.8105,
       "significant": true,
       "z": 4.934
+    },
+    {
+      "cohens_h": 0.056,
+      "diff_ci": [
+        0.0097,
+        0.0354
+      ],
+      "diff_vs_rest": 0.0225,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "toys",
+      "n": 3738,
+      "p_value": 0.000913,
+      "rest_rate": 0.7888,
+      "satisfied_ci": [
+        0.7985,
+        0.8236
+      ],
+      "satisfied_rate": 0.8114,
+      "significant": true,
+      "z": 3.316
+    },
+    {
+      "cohens_h": 0.054,
+      "diff_ci": [
+        0.0083,
+        0.0347
+      ],
+      "diff_vs_rest": 0.0215,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "cool_stuff",
+      "n": 3503,
+      "p_value": 0.002171,
+      "rest_rate": 0.7889,
+      "satisfied_ci": [
+        0.7971,
+        0.8231
+      ],
+      "satisfied_rate": 0.8104,
+      "significant": true,
+      "z": 3.066
     },
     {
       "cohens_h": -0.052,
@@ -325,6 +724,69 @@
       "z": -7.812
     },
     {
+      "cohens_h": -0.049,
+      "diff_ci": [
+        -0.0428,
+        0.0024
+      ],
+      "diff_vs_rest": -0.0202,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "unknown",
+      "n": 1351,
+      "p_value": 0.07022,
+      "rest_rate": 0.79,
+      "satisfied_ci": [
+        0.7466,
+        0.7915
+      ],
+      "satisfied_rate": 0.7698,
+      "significant": false,
+      "z": -1.81
+    },
+    {
+      "cohens_h": 0.048,
+      "diff_ci": [
+        -0.0095,
+        0.0479
+      ],
+      "diff_vs_rest": 0.0192,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "home_appliances",
+      "n": 727,
+      "p_value": 0.205215,
+      "rest_rate": 0.7896,
+      "satisfied_ci": [
+        0.7786,
+        0.8357
+      ],
+      "satisfied_rate": 0.8088,
+      "significant": false,
+      "z": 1.267
+    },
+    {
+      "cohens_h": -0.048,
+      "diff_ci": [
+        -0.0583,
+        0.0187
+      ],
+      "diff_vs_rest": -0.0198,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "home_construction",
+      "n": 461,
+      "p_value": 0.29897,
+      "rest_rate": 0.7898,
+      "satisfied_ci": [
+        0.7295,
+        0.8062
+      ],
+      "satisfied_rate": 0.7701,
+      "significant": false,
+      "z": -1.039
+    },
+    {
       "cohens_h": 0.046,
       "diff_ci": [
         0.013,
@@ -346,6 +808,69 @@
       "z": 6.273
     },
     {
+      "cohens_h": -0.045,
+      "diff_ci": [
+        -0.0373,
+        0.0002
+      ],
+      "diff_vs_rest": -0.0185,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "ES",
+      "n": 1970,
+      "p_value": 0.045686,
+      "rest_rate": 0.7901,
+      "satisfied_ci": [
+        0.7525,
+        0.7896
+      ],
+      "satisfied_rate": 0.7716,
+      "significant": true,
+      "z": -1.998
+    },
+    {
+      "cohens_h": -0.043,
+      "diff_ci": [
+        -0.0368,
+        0.0009
+      ],
+      "diff_vs_rest": -0.018,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "GO",
+      "n": 1944,
+      "p_value": 0.054214,
+      "rest_rate": 0.7901,
+      "satisfied_ci": [
+        0.7529,
+        0.7902
+      ],
+      "satisfied_rate": 0.7721,
+      "significant": false,
+      "z": -1.925
+    },
+    {
+      "cohens_h": -0.042,
+      "diff_ci": [
+        -0.0381,
+        0.0036
+      ],
+      "diff_vs_rest": -0.0172,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "PE",
+      "n": 1580,
+      "p_value": 0.095566,
+      "rest_rate": 0.79,
+      "satisfied_ci": [
+        0.7515,
+        0.7928
+      ],
+      "satisfied_rate": 0.7728,
+      "significant": false,
+      "z": -1.667
+    },
+    {
       "cohens_h": -0.039,
       "diff_ci": [
         -0.0267,
@@ -365,6 +890,48 @@
       "satisfied_rate": 0.7747,
       "significant": true,
       "z": -3.068
+    },
+    {
+      "cohens_h": -0.036,
+      "diff_ci": [
+        -0.0306,
+        0.0011
+      ],
+      "diff_vs_rest": -0.0148,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "baby",
+      "n": 2738,
+      "p_value": 0.061601,
+      "rest_rate": 0.7902,
+      "satisfied_ci": [
+        0.7594,
+        0.7906
+      ],
+      "satisfied_rate": 0.7754,
+      "significant": false,
+      "z": -1.869
+    },
+    {
+      "cohens_h": 0.029,
+      "diff_ci": [
+        -0.002,
+        0.0254
+      ],
+      "diff_vs_rest": 0.0117,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "garden_tools",
+      "n": 3397,
+      "p_value": 0.100705,
+      "rest_rate": 0.7893,
+      "satisfied_ci": [
+        0.7872,
+        0.8141
+      ],
+      "satisfied_rate": 0.801,
+      "significant": false,
+      "z": 1.641
     },
     {
       "cohens_h": -0.029,
@@ -472,6 +1039,27 @@
       "z": -1.204
     },
     {
+      "cohens_h": -0.015,
+      "diff_ci": [
+        -0.0363,
+        0.024
+      ],
+      "diff_vs_rest": -0.0061,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "construction_tools_construction",
+      "n": 721,
+      "p_value": 0.686782,
+      "rest_rate": 0.7898,
+      "satisfied_ci": [
+        0.7521,
+        0.8121
+      ],
+      "satisfied_rate": 0.7836,
+      "significant": false,
+      "z": -0.403
+    },
+    {
       "cohens_h": 0.015,
       "diff_ci": [
         0.0006,
@@ -491,6 +1079,153 @@
       "satisfied_rate": 0.7936,
       "significant": true,
       "z": 2.18
+    },
+    {
+      "cohens_h": 0.013,
+      "diff_ci": [
+        -0.0078,
+        0.0185
+      ],
+      "diff_vs_rest": 0.0053,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "auto",
+      "n": 3773,
+      "p_value": 0.43029,
+      "rest_rate": 0.7895,
+      "satisfied_ci": [
+        0.7817,
+        0.8074
+      ],
+      "satisfied_rate": 0.7949,
+      "significant": false,
+      "z": 0.789
+    },
+    {
+      "cohens_h": -0.01,
+      "diff_ci": [
+        -0.0294,
+        0.0216
+      ],
+      "diff_vs_rest": -0.0039,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "consoles_games",
+      "n": 1004,
+      "p_value": 0.76205,
+      "rest_rate": 0.7898,
+      "satisfied_ci": [
+        0.7594,
+        0.8101
+      ],
+      "satisfied_rate": 0.7859,
+      "significant": false,
+      "z": -0.303
+    },
+    {
+      "cohens_h": 0.007,
+      "diff_ci": [
+        -0.0273,
+        0.033
+      ],
+      "diff_vs_rest": 0.0029,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "MS",
+      "n": 699,
+      "p_value": 0.853756,
+      "rest_rate": 0.7897,
+      "satisfied_ci": [
+        0.7609,
+        0.821
+      ],
+      "satisfied_rate": 0.7926,
+      "significant": false,
+      "z": 0.184
+    },
+    {
+      "cohens_h": -0.004,
+      "diff_ci": [
+        -0.029,
+        0.0253
+      ],
+      "diff_vs_rest": -0.0018,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "MT",
+      "n": 877,
+      "p_value": 0.894477,
+      "rest_rate": 0.7897,
+      "satisfied_ci": [
+        0.7596,
+        0.8137
+      ],
+      "satisfied_rate": 0.7879,
+      "significant": false,
+      "z": -0.133
+    },
+    {
+      "cohens_h": 0.003,
+      "diff_ci": [
+        -0.0151,
+        0.0173
+      ],
+      "diff_vs_rest": 0.0011,
+      "dimension": "product_category",
+      "effect": "negligible",
+      "level": "electronics",
+      "n": 2486,
+      "p_value": 0.891671,
+      "rest_rate": 0.7897,
+      "satisfied_ci": [
+        0.7744,
+        0.8064
+      ],
+      "satisfied_rate": 0.7908,
+      "significant": false,
+      "z": 0.136
+    },
+    {
+      "cohens_h": -0.001,
+      "diff_ci": [
+        -0.0182,
+        0.0174
+      ],
+      "diff_vs_rest": -0.0004,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "DF",
+      "n": 2065,
+      "p_value": 0.96548,
+      "rest_rate": 0.7897,
+      "satisfied_ci": [
+        0.7712,
+        0.8064
+      ],
+      "satisfied_rate": 0.7893,
+      "significant": false,
+      "z": -0.043
+    },
+    {
+      "cohens_h": -0.001,
+      "diff_ci": [
+        -0.0373,
+        0.0366
+      ],
+      "diff_vs_rest": -0.0004,
+      "dimension": "customer_state",
+      "effect": "negligible",
+      "level": "RN",
+      "n": 470,
+      "p_value": 0.984323,
+      "rest_rate": 0.7897,
+      "satisfied_ci": [
+        0.7502,
+        0.8238
+      ],
+      "satisfied_rate": 0.7894,
+      "significant": false,
+      "z": -0.02
     }
   ],
   "multivariate_drivers": {
@@ -679,7 +1414,7 @@
     "model": "logistic regression, ridge-penalised Newton-Raphson",
     "n": 95639,
     "outcome": "satisfied (review score >= 4)",
-    "reference": "non-top states/categories pooled as baseline"
+    "reference": "top 6 states and top 8 categories by volume; all other levels pooled as baseline"
   },
   "nps": {
     "by_state": [

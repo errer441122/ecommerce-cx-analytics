@@ -25,6 +25,7 @@ from __future__ import annotations
 import csv
 import json
 import math
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -40,7 +41,7 @@ MIN_GROUP = 400  # don't rank a state/category level below this many reviews
 TOP_STATES = 6
 TOP_CATEGORIES = 8
 
-# Disclosed Portuguese keyword lexicon (substring match, accent-naive).
+# Disclosed Portuguese keyword lexicon (substring match, negation-aware for positive satisfaction).
 THEME_LEXICON = {
     "Entrega & prazo": ["entrega", "prazo", "atras", "chegou", "demor", "antes do prazo", "rapid"],
     "Produto & qualidade": ["produto", "qualidade", "defeit", "quebrad", "danific", "origin"],
@@ -48,6 +49,10 @@ THEME_LEXICON = {
     "Recomendação / satisfação": ["recomend", "satisfeit", "gostei", "otimo", "ótimo", "excelente"],
     "Atendimento": ["atendimento", "contato", "resposta", "suporte", "reembolso", "troca"],
 }
+NEGATED_SATISFACTION_RE = re.compile(
+    r"\b(?:n[aã]o\s+(?:recomend|gostei|satisfeit|fiquei\s+satisfeit)|insatisfeit)",
+    re.I,
+)
 
 
 def _norm_cdf(z: float) -> float:
@@ -164,11 +169,13 @@ def driver_table(rows: list[dict[str, object]]) -> list[dict[str, object]]:
             "effect": _effect(t["cohens_h"]), "significant": t["p_value"] < 0.05,
         })
 
-    top_states = [s for s, _ in Counter(r["state"] for r in rows).most_common(TOP_STATES)]
-    for st in sorted(top_states):
+    # Evaluate EVERY state and product category meeting MIN_GROUP (>= 400 reviews)
+    # so high-impact smaller states (e.g. MA) and categories (e.g. office_furniture) are never hidden.
+    states = sorted(s for s, c in Counter(r["state"] for r in rows).items() if c >= MIN_GROUP)
+    for st in states:
         add("customer_state", st, [r for r in rows if r["state"] == st])
-    top_cats = [c for c, _ in Counter(r["category"] for r in rows).most_common(TOP_CATEGORIES)]
-    for c in sorted(top_cats):
+    cats = sorted(c for c, cnt in Counter(r["category"] for r in rows).items() if cnt >= MIN_GROUP)
+    for c in cats:
         add("product_category", c, [r for r in rows if r["category"] == c])
     for b in ("fast (≤7d)", "normal (8-14d)", "slow (15d+)"):
         add("delivery_speed", b, [r for r in rows if _speed_bucket(r["delivery_days"]) == b])
@@ -201,6 +208,14 @@ def delivery_sla_cohort(rows: list[dict[str, object]]) -> dict[str, object]:
     }
 
 
+def _matches_theme(theme: str, text: str, kws: list[str]) -> bool:
+    if not any(k in text for k in kws):
+        return False
+    if theme == "Recomendação / satisfação" and NEGATED_SATISFACTION_RE.search(text):
+        return False
+    return True
+
+
 def comment_themes(rows: list[dict[str, object]]) -> list[dict[str, object]]:
     score_by_id = {r["review_id"]: r["score"] for r in rows}
     counts: Counter[str] = Counter()
@@ -215,7 +230,7 @@ def comment_themes(rows: list[dict[str, object]]) -> list[dict[str, object]]:
                 n_comments += 1
                 text = c["comment"].lower()
                 for theme, kws in THEME_LEXICON.items():
-                    if any(k in text for k in kws):
+                    if _matches_theme(theme, text, kws):
                         counts[theme] += 1
                         score_sum[theme] += score_by_id[rid]
     out = []
@@ -305,7 +320,7 @@ def logistic_drivers(rows: list[dict[str, object]]) -> dict[str, object]:
                         "p_value": round(p, 6), "significant": p < 0.05})
     return {"model": "logistic regression, ridge-penalised Newton-Raphson",
             "outcome": "satisfied (review score >= 4)", "n": len(rows),
-            "reference": "non-top states/categories pooled as baseline",
+            "reference": f"top {TOP_STATES} states and top {TOP_CATEGORIES} categories by volume; all other levels pooled as baseline",
             "coefficients": coeffs}
 
 
